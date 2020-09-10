@@ -5,3 +5,4 @@
 📷-WEBCAM: Logitech C920 HD Pro📷
 🎤-MICROFONO: Trust GXT 232 Mantis🎤
 💡-FARETTI LED : Neewer 2pz 5600KUSB💡
+
